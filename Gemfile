@@ -6,4 +6,4 @@ source "https://rubygems.org"
 
 gem "activerecord", "~> 8.0"
 gem 'commonmarker', '~> 2.3.0'
-gem "httparty", "~> 0.23.1"
+gem "httparty", "~> 0.24.0"
